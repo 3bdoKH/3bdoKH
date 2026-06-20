@@ -6,7 +6,7 @@ i'm a self-taught developer from egypt 🇪🇬 who learned to code because i wa
 
 -  writes code that works once and never again
 -  caffeine is not a coping mechanism. it is a personality.
--  stackoverflow is just my unpaid senior developer
+-  Claude is just my unpaid senior developer
 -  i don't fix bugs. i negotiate with them. sometimes we reach a deal.
 -  `git push --force` and then immediately close the laptop and go to bed
 -  has googled "how to center a div" more times than i will ever admit to anyone
