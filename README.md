@@ -2,7 +2,7 @@
 
 > *"sometimes it works. sometimes it catches fire. i push to main anyway and go touch grass."*
 
-i'm a self-taught developer from egypt 🇪🇬 who learned to code because i was bored and now i can't stop. send help. please. i am not okay.
+i'm a self-taught developer from egypt 🇪🇬 who learned to code because i was bored and now i can't stop.
 
 -  writes code that works once and never again
 -  caffeine is not a coping mechanism. it is a personality.
