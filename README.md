@@ -1,13 +1,9 @@
 # sup, i'm abdulrahman .
 
-> *"sometimes it works. sometimes it catches fire. i push to main anyway and go touch grass."*
-
-i'm a self-taught developer from egypt 🇪🇬 who learned to code because i was bored and now i can't stop.
+i'm a developer from egypt who learned to code because i was bored and now i can't stop.
 
 -  writes code that works once and never again
--  caffeine is not a coping mechanism. it is a personality.
 -  Claude is just my unpaid senior developer
--  i don't fix bugs. i negotiate with them. sometimes we reach a deal.
 -  `git push --force` and then immediately close the laptop and go to bed
 -  has googled "how to center a div" more times than i will ever admit to anyone
 
@@ -28,10 +24,10 @@ Git          █████████████████████░�
 
 ---
 
-## how i actually spend my time (an honest investigation)
+## how i actually spend my time 
 
 ```mermaid
-pie title a completely normal dev day (it is not normal)
+pie title a completely normal dev day 
     "writing real code" : 15
     "debugging code i wrote 10 minutes ago" : 35
     "stackoverflow and praying" : 20
@@ -44,7 +40,7 @@ pie title a completely normal dev day (it is not normal)
 
 ## the portfolio — over-engineered, unhinged, and i regret nothing
 
-i built a full-stack portfolio. for myself. with jwt auth. and an admin dashboard. and a hidden CLI easter egg. nobody asked for any of this. i did it anyway.
+i built a full-stack portfolio. for myself. with jwt auth. and an admin dashboard. and a hidden CLI. nobody asked for any of this. i did it anyway.
 
 ```mermaid
 graph TB
@@ -104,22 +100,21 @@ timeline
     2025 : admin dashboards
          : seo, deployment, actual real projects people use
          : built 4 towing websites. don't ask. egypt needed them.
-    2026 : still here. still grinding. send coffee and therapy.
+    2026 : still here. still grinding. send some coffee.
 ```
 
 ---
 
 ## currently building 
 
--  **winsh app** — tow truck platform (react + express + mongodb) because apparently i am the patron saint of egyptian car emergencies
 -  finding increasingly unhinged ways to over-engineer things that could be a single html file
-
+- an actual ERP System built for enterprise-level corporates. (the backend is built in PHP...WTF!!)
+- also a CRM System for marketing agencies and media buyers. 
 
 ## find me (i am always online. this is not healthy.)
 
 -  facebook: [abdulrahman](https://www.facebook.com/profile.php?id=100022343641360)
 -  linkedin: [abdo-khairy](https://www.linkedin.com/in/abdo-khairy-391801305/) ← professional version of me. he is lying.
--  github: [3bdoKH](https://github.com/3bdoKH) ← commit messages get worse after midnight
 
 ---
 
