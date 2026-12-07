@@ -24,6 +24,12 @@ and now i can't stop.
   * has googled "how to center a div" more times than i will ever admit
 ```
 
+## `$ vim about.js`
+
+<div align="center">
+<img src="assets/vim.svg" alt="vim editing about.js: abdo object with name, role frontend developer at DomApp, location Kafr El-Sheikh Egypt, stack React Next.js Node MongoDB PostgreSQL" width="100%"/>
+</div>
+
 ---
 
 ## `$ htop`
@@ -51,79 +57,33 @@ Slp     12%. see systemctl below.
 
 ## `$ systemctl --user status abdo.target`
 
-```console
-● abdo.target - full-stack developer, mostly stable
-     Loaded: loaded (/etc/abdo/life.conf; enabled; vendor preset: bored)
-     Active: active (running) since 2022; 4 years ago
-   Main PID: 1 (coffee)
-
-● coffee.service         loaded active   running  keeps the whole thing alive
-● css.service            loaded active   running  will die on this hill
-● overengineer.service   loaded active   running  cannot be stopped, only restarted
-● php-backend.service    loaded active   running  (the ERP) WTF
-● motivation.service     loaded inactive dead     since 02:00 AM
-● sleep.service          loaded failed   failed   Result: exit-code (git push --force)
-```
+<div align="center">
+<img src="assets/svc.svg" alt="systemctl status of abdo.target: coffee, css, overengineer and php-backend running, motivation dead, sleep failed" width="100%"/>
+</div>
 
 ---
 
-## `$ ps aux --sort=-time`
+## `$ btop`
 
-```mermaid
-pie showData
-    title a completely normal dev day
-    "debugging code i wrote 10 minutes ago" : 35
-    "stackoverflow and praying" : 20
-    "writing real code" : 15
-    "staring at the screen having an existential crisis" : 12
-    "git disasters and their consequences" : 10
-    "rewriting everything i just wrote because i hate it" : 8
-```
-
-```mermaid
-xychart-beta
-    title "one dev day: caffeine vs will to live"
-    x-axis ["9am", "11am", "1pm", "3pm", "5pm", "7pm", "9pm", "11pm", "2am"]
-    y-axis "level" 0 --> 100
-    line [20, 70, 85, 55, 40, 60, 80, 95, 100]
-    line [90, 75, 60, 35, 20, 30, 45, 25, 5]
-```
-
-> line 1 = caffeine. line 2 = will to live. at 2am one hits zero and the other ships the feature.
+<div align="center">
+<img src="assets/btop.svg" alt="btop panel: caffeine peaks at 2am while will to live drops to 5 percent; 35 percent of the day is debugging, 20 stackoverflow, 15 real code" width="100%"/>
+</div>
 
 ---
 
-## `$ git log --graph --oneline --all`
+## `$ git log --graph --oneline --decorate --all`
 
-```mermaid
-gitGraph
-    commit id: "works on my machine"
-    branch feature/small-fix
-    commit id: "small fix"
-    commit id: "small fix 2"
-    commit id: "ok actually rewrite it"
-    checkout main
-    commit id: "friday deploy"
-    merge feature/small-fix
-    commit id: "git push --force"
-    commit id: "closes laptop" tag: "RIP"
-```
+<div align="center">
+<img src="assets/gitlog.svg" alt="git log graph: works on my machine, friday deploy, small fixes, git push --force, closes laptop" width="100%"/>
+</div>
 
 ---
 
 ## `$ journalctl -b | grep abdo`
 
-```diff
-+ 2022 [  OK  ] Started html-css.service. websites so ugly they should be illegal.
-- 2022 [FAILED] self-assessment.service: expected "genius", got "not a genius".
-+ 2023 [  OK  ] javascript.service: finally clicked (02:00, of course).
-- 2023 [FAILED] react.service: regretted immediately.
-- 2023 [FAILED] node-backend.service: crashed. cried. fixed. crashed again.
-+ 2024 [  OK  ] Reached target Full-Stack Apps. jwt + mongodb. felt like a hacker. was just a guy.
-+ 2025 [  OK  ] Started admin-dashboards.service, seo.service, deploy.service.
-+ 2025 [  OK  ] Started towing-website@{1..4}.service. don't ask. egypt needed them.
-+ 2026 [  OK  ] Reached target Still Here. still grinding. send some coffee.
-```
+<div align="center">
+<img src="assets/boot.svg" alt="journalctl boot log: 2022 html-css, 2023 javascript and react, 2024 full-stack apps, 2025 admin dashboards and towing websites, 2026 still here" width="100%"/>
+</div>
 
 ---
 
@@ -264,11 +224,9 @@ AUTHOR
 
 ---
 
-```console
-$ exit
-logout
-Connection to github.com closed.   (if you read all of this, go outside. so do i.)
-```
+<div align="center">
+<img src="assets/panic.svg" alt="kernel panic: sleep.service exited with code 1. end of README, go outside." width="100%"/>
+</div>
 
 <div align="center">
 
