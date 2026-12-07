@@ -29,7 +29,7 @@
 
 ```console
 Git     the 90% is git stash. the other 10% is crying.
-JS      writes it. fears it. loves it. hates it.
+JS      writes it. loves it. hates it.
 CSS     i am good at css and i will die on this hill.
 Rct     useEffect has broken me as a person.
 Nod     it's just javascript but angrier.
@@ -40,7 +40,7 @@ Cof     98%. load-bearing.
 Slp     12%. see systemctl below.
 ```
 
----
+
 
 ## `$ systemctl --user status abdo.target`
 
@@ -48,92 +48,7 @@ Slp     12%. see systemctl below.
 <img src="assets/svc.svg" alt="systemctl status of abdo.target: coffee, css, overengineer and php-backend running, motivation dead, sleep failed" width="100%"/>
 </div>
 
----
 
-## `$ btop`
-
-<div align="center">
-<img src="assets/btop.svg" alt="btop panel: caffeine peaks at 2am while will to live drops to 5 percent; 35 percent of the day is debugging, 20 stackoverflow, 15 real code" width="100%"/>
-</div>
-
----
-
-## `$ git log --graph --oneline --decorate --all`
-
-<div align="center">
-<img src="assets/gitlog.svg" alt="git log graph: works on my machine, friday deploy, small fixes, git push --force, closes laptop" width="100%"/>
-</div>
-
----
-
-## `$ journalctl -b | grep abdo`
-
-<div align="center">
-<img src="assets/boot.svg" alt="journalctl boot log: 2022 html-css, 2023 javascript and react, 2024 full-stack apps, 2025 admin dashboards and towing websites, 2026 still here" width="100%"/>
-</div>
-
----
-
-## `$ ls -la ~/projects`
-
-```console
-drwxr-xr-x  abdo  domapp-erp/            # enterprise ERP (the backend is PHP... WTF)
-drwxr-xr-x  abdo  crm-system/            # marketing agencies and media buyers
-drwxr-xr-x  abdo  portfolio/             # over-engineered. jwt. admin. hidden CLI.
-drwxr-xr-x  abdo  towing-website-{1..4}/ # egypt needed them
--rwx------  abdo  index.html             # what it should have been
-```
-
-## `$ cat TODO`
-
-```console
-[ ] finding increasingly unhinged ways to over-engineer things that could be a single html file
-[~] ERP system for enterprise-level corporates (the backend is PHP... WTF!!)
-[~] CRM system for marketing agencies and media buyers
-```
-
-
-## `$ man abdo`
-
-```console
-ABDO(1)                        User Commands                        ABDO(1)
-
-NAME
-       abdo - full-stack developer. over-engineers on request.
-
-SYNOPSIS
-       abdo [--fullstack-app] [--react|--node|--css] [--towing-website]
-            [--tabs] [--5-years-of-a-2-year-old-framework] [--not-scalable]
-
-OPTIONS
-   accepted
-       --fullstack-app
-              ✅ built by someone who will over-engineer it for free
-
-       --react, --node, --css
-              ✅ talk about them, or why css is simultaneously my passion
-                 and my villain origin story
-
-       --towing-website
-              ✅ i have experience. too much experience.
-
-   rejected
-       --5-years-of-a-2-year-old-framework
-              ❌ recruiters. i hope your dropdown menus never align properly.
-
-       --not-scalable
-              ❌ it works. leave me alone.
-
-BUGS
-       cannot center a div on the first try. fix pending since 2022.
-
-AUTHOR
-       Abdulrahman Khairy <abdokhairy.tech>
-```
-
-**SEE ALSO:** [abdokhairy.tech](https://abdokhairy.tech) · [linkedin](https://www.linkedin.com/in/abdo-khairy-391801305/) · [facebook](https://www.facebook.com/profile.php?id=100022343641360)
-
----
 
 <div align="center">
 <img src="assets/panic.svg" alt="kernel panic: sleep.service exited with code 1. end of README, go outside." width="100%"/>
