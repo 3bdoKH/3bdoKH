@@ -8,21 +8,6 @@
 
 </div>
 
----
-
-## `$ cat about.txt`
-
-```console
-sup, i'm abdulrahman .
-
-i'm a developer from egypt who learned to code because i was bored
-and now i can't stop.
-
-  * writes code that works once and never again
-  * Claude is just my unpaid senior developer
-  * `git push --force` and then immediately close the laptop and go to bed
-  * has googled "how to center a div" more times than i will ever admit
-```
 
 ## `$ vim about.js`
 
@@ -34,11 +19,13 @@ and now i can't stop.
 
 ## `$ htop`
 
-> what i actually know (according to me, which is a biased source)
+> what i actually know (according to me)
 
 <div align="center">
 <img src="assets/htop.svg" alt="htop: skill meters" width="100%"/>
 </div>
+
+
 
 ```console
 Git     the 90% is git stash. the other 10% is crying.
@@ -97,65 +84,6 @@ drwxr-xr-x  abdo  towing-website-{1..4}/ # egypt needed them
 -rwx------  abdo  index.html             # what it should have been
 ```
 
-### the portfolio, over-engineered, unhinged, and i regret nothing
-
-```console
-$ tree portfolio/ -L 3        # artist's impression
-portfolio/
-├── client/                   # react + vite, yes i used vite, fight me
-│   ├── hero/                 # the part where i lie about myself
-│   ├── projects/             # evidence of my crimes
-│   ├── skills/               # bar charts i made look higher than they should be
-│   ├── contact/              # please talk to me
-│   ├── cli/                  # easter egg. built for 3 people including myself
-│   └── admin/                # so i can feel powerful
-└── server/                   # node + express. works on my machine
-    ├── auth/                 # jwt, because i'm paranoid
-    ├── security/             # helmet + rate limiter. someone tried something funny once
-    ├── mail/                 # nodemailer. pings me at 3am when someone says hi
-    └── db/                   # mongodb. schemas are a social construct
-```
-
-```mermaid
-graph LR
-    U([visitor]) -->|desperate requests| FE
-    subgraph FE ["frontend · react + vite"]
-        H[hero] --- P[projects] --- S[skills]
-        C[contact]
-        CLI["hidden CLI 🕹️"]
-        A[admin dashboard]
-    end
-    FE -->|rest api · resting in peace| BE
-    subgraph BE ["backend · node + express"]
-        AU[jwt auth]
-        SEC[helmet + rate limiter]
-        M[nodemailer]
-    end
-    BE --> DB[("mongodb<br/>projects · messages · admin: just me")]
-    C --> M
-    M -.->|3am ping| ME([abdo])
-
-    classDef fe fill:#0d1117,stroke:#3fb950,color:#c9d1d9
-    classDef be fill:#0d1117,stroke:#58a6ff,color:#c9d1d9
-    classDef db fill:#0d1117,stroke:#d29922,color:#c9d1d9
-    class H,P,S,C,CLI,A fe
-    class AU,SEC,M be
-    class DB db
-```
-
-| thing | what it does | was it necessary |
-|---|---|---|
-| frontend | react + vite, dark terminal theme | yes obviously |
-| backend | express api, jwt, rate limiting | probably not but here we are |
-| db | mongodb | schemas are a social construct |
-| security | helmet, bcrypt, input validation | someone tried something funny once |
-| easter egg | hidden CLI terminal | built for me. found by nobody. |
-| admin panel | manage projects and messages | i felt like a ceo for 10 minutes |
-| contact | emails me via nodemailer | i check it obsessively |
-| deployed | vercel | and i refreshed the url 47 times after |
-
----
-
 ## `$ cat TODO`
 
 ```console
@@ -164,20 +92,6 @@ graph LR
 [~] CRM system for marketing agencies and media buyers
 ```
 
----
-
-## `$ ./stats.sh`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=3bdoKH&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&count_private=true" alt="github stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=3bdoKH&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&langs_count=8" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=3bdoKH&hide_border=true&background=0d1117&ring=3fb950&fire=d29922&currStreakLabel=3fb950&sideLabels=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
-
-</div>
-
----
 
 ## `$ man abdo`
 
@@ -204,9 +118,6 @@ OPTIONS
               ✅ i have experience. too much experience.
 
    rejected
-       --tabs
-              ❌ tabs instead of spaces. i will not recover from this.
-
        --5-years-of-a-2-year-old-framework
               ❌ recruiters. i hope your dropdown menus never align properly.
 
